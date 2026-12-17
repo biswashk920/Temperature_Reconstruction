@@ -29,8 +29,7 @@ Four sites are used across the pipeline, each playing a different role:
 
 > **Note:** one station's temperature record has gaps that required handling before use.
 
-=======
->>>>>>> 143159defbea834ea5fce80785b45aa6a6ab8c31
+
 ## Repository Contents
 
 - `ML_Temp_Recons.ipynb` — the full analysis notebook, from data loading through model training, validation, and long-term trend reconstruction.
