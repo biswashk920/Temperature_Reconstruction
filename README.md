@@ -14,7 +14,7 @@ The pipeline:
 4. **Out-of-domain validation** — tests generalization by applying the trained model to station data withheld from training.
 5. **Long-term reconstruction** — applies the trained model to decades of historical ERA5-Land data to produce a bias-corrected temperature time series, followed by trend analysis (linear regression, OLS with confidence intervals, anomaly detection relative to a historical baseline, and seasonal trend decomposition).
 
-<<<<<<< HEAD
+
 ## Station Roles
 
 Four sites are used across the pipeline, each playing a different role:
@@ -27,7 +27,7 @@ Four sites are used across the pipeline, each playing a different role:
 | Halji | Out-of-domain validation — withheld from training, used to check generalization |
 | Til | Reconstructed — no station record used; the trained model is applied to Til's long-term (1950–2024) ERA5-Land data to produce the bias-corrected reconstruction and trend analysis |
 
-> **Note:** one station's temperature record has gaps that required handling before use — *(name to be added)*.
+> **Note:** one station's temperature record has gaps that required handling before use.
 
 =======
 >>>>>>> 143159defbea834ea5fce80785b45aa6a6ab8c31
